@@ -1,4 +1,5 @@
 RewriteEngine On
+RewriteRule ^en\.html$ https://music-kyoto.com/ [L,R=301]
 RewriteCond %{HTTP_HOST} ^www\.music-kyoto\.com$ [NC,OR]
 RewriteCond %{HTTPS} off
 RewriteRule ^(.*)$ https://music-kyoto.com/$1 [L,R=301]
