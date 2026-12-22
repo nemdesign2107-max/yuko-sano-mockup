@@ -558,3 +558,15 @@ a.hd-logo{display:block;text-decoration:none}
 /* ===== フォーム：プルダウンの注釈と矢印 ===== */
 .f-hint{font-size:12px;color:rgba(255,255,255,.62);margin:-2px 0 8px;line-height:1.6}
 .f-sel{appearance:none;-webkit-appearance:none;padding-right:40px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23D4AF6E' stroke-width='1.6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 16px center;cursor:pointer}
+
+/* ===== 見出し：斜体なし・黒で統一 ===== */
+.h2 em{font-style:normal;color:var(--ink)}
+.s-contact .h2 em{color:#fff}
+.sub-h span{font-style:normal}
+
+/* ===== メインキャッチ：少し大きく・行間を詰める ===== */
+.hero-h1{font-size:clamp(26px,7.6vw,58px);line-height:1.28}
+
+/* ===== ヒーローのラベル：ボタンに見えない控えめな表記 ===== */
+.hero-badge{display:flex;align-items:center;gap:12px;background:none;border:none;border-radius:0;padding:0;font-size:13px;font-weight:500;letter-spacing:.14em;color:var(--gold);margin-bottom:24px}
+.hero-badge::before{content:'';width:32px;height:1px;background:var(--gold);flex:none}
