@@ -575,3 +575,16 @@ a.hd-logo{display:block;text-decoration:none}
 .hero-lead{margin-bottom:20px}
 .hero-chips{border-top:none;padding-top:0;margin-bottom:32px}
 .hero-btns{margin-bottom:0}
+
+/* ===== 見出し：全体を赤で統一(お問い合わせ欄は白＋金のまま) ===== */
+.h2{color:var(--red)}
+.s-contact .h2{color:#fff}
+
+/* ===== ワークショップ案内：カード全体にロールオーバー ===== */
+.sub-card{transition:border-color .25s,box-shadow .25s,transform .25s,background .25s}
+.sub-img{transition:transform .5s}
+.sub-card{overflow:hidden}
+.sub-card:hover{border-color:rgba(139,46,64,.45);box-shadow:0 12px 32px rgba(26,18,8,.1);transform:translateY(-3px);background:#fffdfb}
+.sub-card:hover .sub-img{transform:scale(1.03)}
+.sub-card:hover .sub-more{border-bottom-color:currentColor}
+.sub-card:focus-visible{outline:2px solid var(--red);outline-offset:3px}
