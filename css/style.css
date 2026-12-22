@@ -611,7 +611,7 @@ a.hd-logo{display:block;text-decoration:none}
 .ig-note{flex:1;min-width:220px;font-size:14px;color:var(--body);line-height:1.8}
 
 /* ===== 見出しの英訳：小さく控えめに ===== */
-.h2 .en{font-family:var(--fh);font-size:clamp(15px,1.4vw,17px);font-weight:500;letter-spacing:.06em;color:var(--muted);margin-top:10px;line-height:1.4}
+.h2 .en{font-family:var(--fh);font-size:clamp(17px,1.7vw,21px);font-weight:500;letter-spacing:.06em;color:var(--muted);margin-top:10px;line-height:1.4}
 .s-contact .h2 .en{color:rgba(255,255,255,.72)}
 
 /* ===== 数字：読みやすい書体に(料金・実績・流れの番号) ===== */
@@ -620,3 +620,12 @@ a.hd-logo{display:block;text-decoration:none}
 .plan-price small{font-weight:400}
 .stats b{font-size:26px;font-weight:600;margin-bottom:6px}
 .fs-num{font-size:15px;font-weight:600}
+
+/* ===== 主な司会担当会場：枠をやめて、すっきりした一覧に ===== */
+.venues{display:grid;grid-template-columns:repeat(4,1fr);gap:0 28px;margin-top:14px;border-top:1px solid var(--border)}
+.venues li{background:none;border:none;border-bottom:1px solid var(--border);border-radius:0;padding:14px 0 14px 16px;position:relative;white-space:normal;font-size:15px;line-height:1.5}
+.venues li::before{content:'';position:absolute;left:0;top:22px;width:5px;height:5px;border-radius:50%;background:var(--gold)}
+.venues li span{margin-top:2px}
+@media (max-width:1024px){.venues{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:480px){.venues{grid-template-columns:1fr}}
+.venues li{word-break:keep-all;overflow-wrap:anywhere}
