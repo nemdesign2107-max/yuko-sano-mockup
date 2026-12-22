@@ -6,3 +6,6 @@ BaseSiteImages/*.png
 # 中間クロップ（section_*）も除外、使用する crops/ だけ含める
 BaseSiteImages/crops/section_*.png
 sing-to-shine-deploy.zip
+# ファビコン用PNGは含める
+!BaseSiteImages/apple-touch-icon.png
+!BaseSiteImages/favicon-32.png

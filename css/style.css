@@ -544,3 +544,17 @@ a.hd-logo{display:block;text-decoration:none}
 .more::after{content:'→';flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--red);color:#fff;font-size:14px;transition:transform .2s}
 .more:hover{border-color:var(--red);background:rgba(139,46,64,.04)}
 .more:hover::after{transform:translateX(3px)}
+
+/* ===== 主な司会担当会場：会場名ごとに区切る ===== */
+.venue-label{margin-top:32px;font-size:13px;font-weight:600;letter-spacing:.08em;color:var(--ink)}
+.venues{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;padding:0}
+.venues li{white-space:nowrap;background:var(--white);border:1px solid var(--border);border-radius:6px;padding:8px 14px;font-size:14px;line-height:1.4;color:var(--ink)}
+.venues li span{display:block;font-size:11px;color:var(--muted);letter-spacing:.02em}
+.venue-note{margin-top:14px;font-size:14px;color:var(--body);line-height:1.8}
+
+/* ===== 日本語見出しの斜体をやめる ===== */
+.h2 em{font-style:normal}
+
+/* ===== フォーム：プルダウンの注釈と矢印 ===== */
+.f-hint{font-size:12px;color:rgba(255,255,255,.62);margin:-2px 0 8px;line-height:1.6}
+.f-sel{appearance:none;-webkit-appearance:none;padding-right:40px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23D4AF6E' stroke-width='1.6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 16px center;cursor:pointer}
