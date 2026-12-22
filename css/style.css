@@ -632,3 +632,5 @@ a.hd-logo{display:block;text-decoration:none}
 .h2.h2-sm{font-family:var(--fb);font-size:22px;font-weight:600;line-height:1.4;letter-spacing:.04em;margin-bottom:0;padding-bottom:12px;border-bottom:1px solid var(--border)}
 .h2.h2-sm .en{display:inline;margin:0 0 0 12px;font-size:14px;font-weight:500;letter-spacing:.1em;color:var(--gold)}
 .h2-sm + .notes{margin-top:20px}
+.nobr{display:inline-block}
+a.footer-logo{text-decoration:none;transition:color .2s}a.footer-logo:hover{color:rgba(255,255,255,.85)}
