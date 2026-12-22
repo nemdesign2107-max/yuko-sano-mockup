@@ -538,3 +538,9 @@ a.hd-logo{display:block;text-decoration:none}
 .hero-h1{font-size:clamp(26px,7.2vw,48px)}
 .hero-h1 .ln{display:block;white-space:nowrap}
 .hero-text{max-width:720px}
+
+/* ===== 「詳しい料金」リンク：枠つき＋丸い矢印 ===== */
+.more{display:inline-flex;align-items:center;gap:14px;margin-top:32px;padding:12px 14px 12px 24px;border:1px solid rgba(139,46,64,.35);border-bottom:1px solid rgba(139,46,64,.35);border-radius:999px;background:var(--white);color:var(--red);font-size:14px;font-weight:500;line-height:1.5;transition:background .2s,border-color .2s}
+.more::after{content:'→';flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--red);color:#fff;font-size:14px;transition:transform .2s}
+.more:hover{border-color:var(--red);background:rgba(139,46,64,.04)}
+.more:hover::after{transform:translateX(3px)}
