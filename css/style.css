@@ -613,3 +613,10 @@ a.hd-logo{display:block;text-decoration:none}
 /* ===== 見出しの英訳：小さく控えめに ===== */
 .h2 .en{font-family:var(--fh);font-size:clamp(15px,1.4vw,17px);font-weight:500;letter-spacing:.06em;color:var(--muted);margin-top:10px;line-height:1.4}
 .s-contact .h2 .en{color:rgba(255,255,255,.72)}
+
+/* ===== 数字：読みやすい書体に(料金・実績・流れの番号) ===== */
+.plan-price,.stats b,.fs-num{font-family:'Noto Sans','Noto Sans JP',sans-serif;font-variant-numeric:lining-nums tabular-nums;letter-spacing:.01em}
+.plan-price{font-size:32px;font-weight:600;margin:16px 0 4px}
+.plan-price small{font-weight:400}
+.stats b{font-size:26px;font-weight:600;margin-bottom:6px}
+.fs-num{font-size:15px;font-weight:600}
