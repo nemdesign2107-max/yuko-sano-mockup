@@ -627,3 +627,8 @@ a.hd-logo{display:block;text-decoration:none}
 @media (max-width:1024px){.venues{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:480px){.venues{grid-template-columns:1fr}}
 .venues li{word-break:keep-all;overflow-wrap:anywhere}
+
+/* ===== 料金ページの小見出し(オプション／ご注意事項) ===== */
+.h2.h2-sm{font-family:var(--fb);font-size:22px;font-weight:600;line-height:1.4;letter-spacing:.04em;margin-bottom:0;padding-bottom:12px;border-bottom:1px solid var(--border)}
+.h2.h2-sm .en{display:inline;margin:0 0 0 12px;font-size:14px;font-weight:500;letter-spacing:.1em;color:var(--gold)}
+.h2-sm + .notes{margin-top:20px}
