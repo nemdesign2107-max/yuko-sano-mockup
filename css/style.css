@@ -572,7 +572,7 @@ a.hd-logo{display:block;text-decoration:none}
 .hero-badge::before{content:'';width:32px;height:1px;background:var(--gold);flex:none}
 
 /* ===== チップを説明文の下へ ===== */
-.hero-lead{margin-bottom:20px}
+.hero-lead{margin-bottom:32px}
 .hero-chips{border-top:none;padding-top:0;margin-bottom:32px}
 .hero-btns{margin-bottom:0}
 
@@ -609,3 +609,7 @@ a.hd-logo{display:block;text-decoration:none}
 .ig-btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(225,48,108,.3)}
 .ig-btn:hover .ig-arrow{transform:translateX(3px)}
 .ig-note{flex:1;min-width:220px;font-size:14px;color:var(--body);line-height:1.8}
+
+/* ===== 見出しの英訳：小さく控えめに ===== */
+.h2 .en{font-family:var(--fh);font-size:clamp(15px,1.4vw,17px);font-weight:500;letter-spacing:.06em;color:var(--muted);margin-top:10px;line-height:1.4}
+.s-contact .h2 .en{color:rgba(255,255,255,.72)}
