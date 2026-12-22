@@ -533,3 +533,8 @@ a.hd-logo{display:block;text-decoration:none}
 .review blockquote .en{margin-top:10px}
 .review figcaption{margin-top:18px;padding-top:12px;border-top:1px solid var(--border);font-size:12px;letter-spacing:.08em;color:var(--muted)}
 @media (max-width:900px){.reviews{grid-template-columns:1fr}}
+
+/* ===== キャッチコピー：1行ずつ折り返さない ===== */
+.hero-h1{font-size:clamp(26px,7.2vw,48px)}
+.hero-h1 .ln{display:block;white-space:nowrap}
+.hero-text{max-width:720px}
