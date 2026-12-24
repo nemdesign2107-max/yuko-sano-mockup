@@ -634,3 +634,7 @@ a.hd-logo{display:block;text-decoration:none}
 .h2-sm + .notes{margin-top:20px}
 .nobr{display:inline-block}
 a.footer-logo{text-decoration:none;transition:color .2s}a.footer-logo:hover{color:rgba(255,255,255,.85)}
+
+/* ===== Review captions: name + occasion/venue ===== */
+.review figcaption b{display:block;font-weight:600;font-size:14px;color:var(--ink);letter-spacing:.06em}
+.review figcaption span{display:block;margin-top:4px;font-family:var(--fh);font-size:14px;letter-spacing:.04em;color:var(--gold)}
