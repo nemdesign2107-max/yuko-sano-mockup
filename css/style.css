@@ -642,3 +642,7 @@ a.footer-logo{text-decoration:none;transition:color .2s}a.footer-logo:hover{colo
 /* ===== Section headings: bold (Japanese in Shippori Mincho B1, same as hero catch) ===== */
 .h2{font-family:'Cormorant Garamond','Shippori Mincho B1','Noto Serif JP',serif;font-weight:500;letter-spacing:.05em}
 .h2.h2-sm{font-family:var(--fb);font-weight:600}
+
+/* ===== Hero photo: keep the head in frame on wide screens ===== */
+.hero-photo img{object-position:72% 8%}
+@media (max-width:1024px){.hero-photo img{object-position:78% 10%}}
