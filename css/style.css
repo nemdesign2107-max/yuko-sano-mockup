@@ -638,3 +638,7 @@ a.footer-logo{text-decoration:none;transition:color .2s}a.footer-logo:hover{colo
 /* ===== Review captions: name + occasion/venue ===== */
 .review figcaption b{display:block;font-weight:600;font-size:14px;color:var(--ink);letter-spacing:.06em}
 .review figcaption span{display:block;margin-top:4px;font-family:var(--fh);font-size:14px;letter-spacing:.04em;color:var(--gold)}
+
+/* ===== Section headings: bold (Japanese in Shippori Mincho B1, same as hero catch) ===== */
+.h2{font-family:'Cormorant Garamond','Shippori Mincho B1','Noto Serif JP',serif;font-weight:700;letter-spacing:.04em}
+.h2.h2-sm{font-family:var(--fb);font-weight:600}
