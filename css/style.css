@@ -646,3 +646,15 @@ a.footer-logo{text-decoration:none;transition:color .2s}a.footer-logo:hover{colo
 /* ===== Hero photo: keep the head in frame on wide screens ===== */
 .hero-photo img{object-position:72% 8%}
 @media (max-width:1024px){.hero-photo img{object-position:78% 10%}}
+
+/* ===== Movie section (vertical MC video, below profile) ===== */
+.s-movie{background:var(--offwhite)}
+.mv-layout{display:grid;grid-template-columns:1fr minmax(260px,360px);gap:56px;align-items:center}
+.mv-frame{position:relative}
+.mv-frame::before{content:'';position:absolute;inset:14px -14px -14px 14px;border:1px solid var(--gold);border-radius:var(--r);z-index:0}
+.mv-video{position:relative;z-index:1;display:block;width:100%;height:auto;aspect-ratio:9/16;object-fit:cover;background:#1a1208;border-radius:var(--r);box-shadow:0 14px 36px rgba(26,18,8,.14)}
+@media (max-width:900px){
+  .mv-layout{grid-template-columns:1fr;gap:32px}
+  .mv-frame{width:100%;max-width:400px;margin:0 auto}
+  .mv-frame::before{inset:10px -10px -10px 10px}
+}
